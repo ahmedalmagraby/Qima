@@ -1,0 +1,104 @@
+:root {
+  color-scheme: light;
+
+  /* Fonts */
+  --font-sans: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-ar: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Editorial Fintech Light Palette */
+  --bg-canvas: #f6f5f0;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efede6;
+  --bg-inset: #f9f8f4;
+  --bg-elevated: #ffffff;
+
+  --text-primary: #111827;
+  --text-secondary: #475467;
+  --text-muted: #667085;
+  --text-on-accent: #ffffff;
+
+  --border-subtle: #e3e0d7;
+  --border-strong: #c8c4b8;
+  --border-focus: #0b6e53;
+
+  --accent: #0b6e53;
+  --accent-hover: #085842;
+  --accent-soft: #e6f4ef;
+  --accent-border: #9bd3c0;
+
+  --amber: #b45309;
+  --amber-soft: #fef5e7;
+  --amber-border: #eab367;
+  --amber-text: #7c3504;
+
+  --danger: #b42318;
+  --danger-soft: #fef3f2;
+  --danger-border: #f4b4af;
+
+  --bar-orig: #64748b;
+  --bar-pos: #0b6e53;
+  --bar-neg: #c2410c;
+  --bar-fair: #111827;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.05);
+  --shadow-md: 0 6px 20px -6px rgba(17, 24, 39, 0.09), 0 2px 6px -2px rgba(17, 24, 39, 0.04);
+  --shadow-lg: 0 22px 50px -12px rgba(17, 24, 39, 0.24);
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-canvas: #0f1215;
+  --bg-surface: #171b20;
+  --bg-subtle: #20262e;
+  --bg-inset: #13171b;
+  --bg-elevated: #1c2128;
+
+  --text-primary: #f3f4f6;
+  --text-secondary: #b6c0cc;
+  --text-muted: #8b96a5;
+  --text-on-accent: #062119;
+
+  --border-subtle: #2a313b;
+  --border-strong: #3e4856;
+  --border-focus: #34d399;
+
+  --accent: #34d399;
+  --accent-hover: #5eead4;
+  --accent-soft: #102a22;
+  --accent-border: #1e5b47;
+
+  --amber: #f59e0b;
+  --amber-soft: #2a1e0b;
+  --amber-border: #784c11;
+  --amber-text: #fcd34d;
+
+  --danger: #f87171;
+  --danger-soft: #2e1515;
+  --danger-border: #7f2929;
+
+  --bar-orig: #94a3b8;
+  --bar-pos: #34d399;
+  --bar-neg: #fb923c;
+  --bar-fair: #f3f4f6;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px -8px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 60px -12px rgba(0, 0, 0, 0.72);
+}
+
+@media (forced-colors: active) {
+  :root {
+    --border-subtle: CanvasText;
+    --border-strong: CanvasText;
+    --accent: Highlight;
+  }
+}
